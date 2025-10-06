@@ -25,7 +25,7 @@ ignored_warnings_from = ['contracts/lib']
 # Without the optimizer we hit stack too deep errors.
 optimizer = true
 
-# See more config options https://github.com/foundry-rs/foundry/tree/master/config
+# See more config options https://github.com/foundry-rs/foundry/tree/master/crates/config
 #
 [invariant]
 show_metrics = true
